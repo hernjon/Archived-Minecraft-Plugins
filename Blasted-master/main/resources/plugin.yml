@@ -1,0 +1,9 @@
+name: Blasted
+main: mctourney.blasted.main.Blasted
+version: 1.0.0
+api-version: 1.13
+author: JonathanH
+depend: [Shared]
+commands:
+  gang:
+    aliases: [team, party, group]
